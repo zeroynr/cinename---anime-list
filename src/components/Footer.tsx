@@ -70,7 +70,7 @@ export default function Footer() {
                   fontFamily: "var(--font-marck-script), cursive",
                 }}
               >
-                Kitsu
+                Cinename
               </span>
             </Link>
             <p className="text-sm leading-relaxed text-gray-400 max-w-[260px] mb-4">
@@ -78,7 +78,7 @@ export default function Footer() {
               control of everything you watch.
             </p>
             <a
-              href="https://github.com/erickdc7"
+              href="https://github.com/zeroynr"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center w-8 h-8 rounded-lg text-gray-400 hover:text-white transition-colors"
