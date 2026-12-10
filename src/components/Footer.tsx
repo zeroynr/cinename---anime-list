@@ -131,7 +131,7 @@ export default function Footer() {
               Tenrai API
             </a>
           </span>
-          <span>© 2026 Kitsu. All rights reserved.</span>
+          <span>© 2026 cinename. All rights reserved.</span>
           <span className="flex items-center gap-3">
             <a
               href="#"
